@@ -16,7 +16,7 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/auth")
-@CrossOrigin({"http://localhost:4200", "https://onlineexamportal.up.railway.app"})
+@CrossOrigin(origins = "*")
 public class UserController {
 
     @Autowired
